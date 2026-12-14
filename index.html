@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weatherly | Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="header">
+      <h2>☀ Weatherly</h2>
+      <p>Your personal weather dashboard</p>
+    </header>
+
+    <section class="search-section">
+      <form id="search-form">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Search for a city..."
+          required
+        >
+        <button type="submit" id="search-btn">Search</button>
+      </form>
+
+      <select id="unit-select" aria-label="Temperature unit">
+        <option value="celsius">°C</option>
+        <option value="fahrenheit">°F</option>
+      </select>
+    </section>
+
+    <p id="status" role="status"></p>
+
+    <main id="weather-content">
+
+      <section class="current-weather card">
+        <div class="location-info">
+          <div>
+            <h1 id="city-name">Chennai</h1>
+            <p id="current-date">Loading date...</p>
+          </div>
+          <div class="weather-icon" id="main-icon">☀️</div>
+        </div>
+
+        <div class="temperature">
+          <span id="temperature">--</span>
+          <span class="degree" id="temperature-unit">°C</span>
+        </div>
+
+        <h3 id="weather-description">Loading...</h3>
+      </section>
+
+      <section class="details-section">
+        <h2>Today's Highlights</h2>
+
+        <div class="details-grid">
+
+          <div class="detail-card card">
+            <p>Feels Like</p>
+            <h2 id="feels-like">--</h2>
+            <span>🌡️</span>
+          </div>
+
+          <div class="detail-card card">
+            <p>Humidity</p>
+            <h2 id="humidity">--</h2>
+            <span>💧</span>
+          </div>
+
+          <div class="detail-card card">
+            <p>Wind Speed</p>
+            <h2 id="wind">--</h2>
+            <span>💨</span>
+          </div>
+
+          <div class="detail-card card">
+            <p>Precipitation</p>
+            <h2 id="precipitation">--</h2>
+            <span>🌧️</span>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="forecast-section">
+        <h2>7-Day Forecast</h2>
+        <div class="daily-grid" id="daily-forecast"></div>
+      </section>
+
+      <section class="hourly-section card">
+        <div class="hourly-header">
+          <h2>Hourly Forecast</h2>
+          <select id="day-select" aria-label="Select forecast day"></select>
+        </div>
+
+        <div class="hourly-grid" id="hourly-forecast"></div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Weather data provided by Open-Meteo</p>
+      <p>Made with HTML, CSS & JavaScript</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
